@@ -1,0 +1,352 @@
+-- Merging decision tree log ---
+manifest
+ADDED from C:\Users\杨冬春\.qclaw\workspace\WearGuba\app\src\main\AndroidManifest.xml:2:1-28:12
+INJECTED from C:\Users\杨冬春\.qclaw\workspace\WearGuba\app\src\main\AndroidManifest.xml:2:1-28:12
+INJECTED from C:\Users\杨冬春\.qclaw\workspace\WearGuba\app\src\main\AndroidManifest.xml:2:1-28:12
+INJECTED from C:\Users\杨冬春\.qclaw\workspace\WearGuba\app\src\main\AndroidManifest.xml:2:1-28:12
+MERGED from [androidx.wear.compose:compose-material-core:1.3.1] C:\Users\杨冬春\.gradle\caches\transforms-3\f9768d96db4df1565ba221a697006adf\transformed\compose-material-core-1.3.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.wear.compose:compose-navigation:1.3.1] C:\Users\杨冬春\.gradle\caches\transforms-3\fc5f5c4266cf1ce6535e7c21e0e40c99\transformed\compose-navigation-1.3.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.wear.compose:compose-foundation:1.3.1] C:\Users\杨冬春\.gradle\caches\transforms-3\a81d96c373653cf368d3dd5271b44788\transformed\compose-foundation-1.3.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.wear.compose:compose-material:1.3.1] C:\Users\杨冬春\.gradle\caches\transforms-3\4da7bc6e925f30ec3e74984519a86e1a\transformed\compose-material-1.3.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.wear:wear-ongoing:1.0.0] C:\Users\杨冬春\.gradle\caches\transforms-3\a02b7eb9763243d10b6d2b7bc4ecbabc\transformed\wear-ongoing-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.navigation:navigation-common-ktx:2.6.0] C:\Users\杨冬春\.gradle\caches\transforms-3\8087336133148b71f86143d98b15d751\transformed\navigation-common-ktx-2.6.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.6.0] C:\Users\杨冬春\.gradle\caches\transforms-3\904dfafd619576df45ea6b6d982b5af3\transformed\navigation-runtime-ktx-2.6.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-compose:2.6.0] C:\Users\杨冬春\.gradle\caches\transforms-3\ebeeeee9df0650d1954cf8155bf8e725\transformed\navigation-compose-2.6.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-common:2.6.0] C:\Users\杨冬春\.gradle\caches\transforms-3\a1048241c9d3cf5d3adbcb951d4014ca\transformed\navigation-common-2.6.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-runtime:2.6.0] C:\Users\杨冬春\.gradle\caches\transforms-3\67832061d9117efde6c05d8d1678903c\transformed\navigation-runtime-2.6.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity:1.8.2] C:\Users\杨冬春\.gradle\caches\transforms-3\3f21e86174c8dfe41db2f3daf1fcccbd\transformed\activity-1.8.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity-ktx:1.8.2] C:\Users\杨冬春\.gradle\caches\transforms-3\71bbd1b6415f13443627c33da558a598\transformed\activity-ktx-1.8.2\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-compose:1.8.2] C:\Users\杨冬春\.gradle\caches\transforms-3\2374fa5a0c5a4929b8ad19568b6c89ff\transformed\activity-compose-1.8.2\AndroidManifest.xml:2:1-7:12
+MERGED from [io.coil-kt:coil-compose:2.5.0] C:\Users\杨冬春\.gradle\caches\transforms-3\a18a828b5c25e8992b9456b7946f8fe9\transformed\coil-compose-2.5.0\AndroidManifest.xml:2:1-7:12
+MERGED from [io.coil-kt:coil-compose-base:2.5.0] C:\Users\杨冬春\.gradle\caches\transforms-3\36959e7f3e16e653254dd2a54e6b2ad8\transformed\coil-compose-base-2.5.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-core-android:1.6.0] C:\Users\杨冬春\.gradle\caches\transforms-3\f6cff88b1ff6b24f28e957ccac0adac3\transformed\material-icons-core-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-ripple-android:1.6.0] C:\Users\杨冬春\.gradle\caches\transforms-3\6f392be5b8740c926bbdc8806cb85ed4\transformed\material-ripple-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-core-android:1.6.0] C:\Users\杨冬春\.gradle\caches\transforms-3\cd61d85ea5c2bc46f7d9bfcf1294d912\transformed\animation-core-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-android:1.6.0] C:\Users\杨冬春\.gradle\caches\transforms-3\b8edbda07337e49a8b1c4a6f4a541d17\transformed\animation-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.6.0] C:\Users\杨冬春\.gradle\caches\transforms-3\646e6d5f60820bacdef1968f90483c4c\transformed\foundation-layout-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-android:1.6.0] C:\Users\杨冬春\.gradle\caches\transforms-3\f0b6f5ce454d2564f30e14422f2226ea\transformed\foundation-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-unit-android:1.6.0] C:\Users\杨冬春\.gradle\caches\transforms-3\f0aac92019b701ef0310f338ce20b07b\transformed\ui-unit-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-graphics-android:1.6.0] C:\Users\杨冬春\.gradle\caches\transforms-3\160f83fb26f00ab279244dd59a138cc9\transformed\ui-graphics-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-geometry-android:1.6.0] C:\Users\杨冬春\.gradle\caches\transforms-3\31ae56d8fee1554df4b99bafa9da6573\transformed\ui-geometry-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-util-android:1.6.0] C:\Users\杨冬春\.gradle\caches\transforms-3\a9b8ff458c355262b3e2c6fa66bc4e4e\transformed\ui-util-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-text-android:1.6.0] C:\Users\杨冬春\.gradle\caches\transforms-3\795c16e3d3230c93f65f729e18311f80\transformed\ui-text-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\杨冬春\.gradle\caches\transforms-3\6550c38e8c4d45945e6e4ea3d2f04f76\transformed\emoji2-1.3.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\杨冬春\.gradle\caches\transforms-3\f32f8a6bb35ea86a0bdc621e810ebd3e\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] C:\Users\杨冬春\.gradle\caches\transforms-3\86f269d9a5d25d9db3a0c3844d69e947\transformed\lifecycle-livedata-core-2.7.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] C:\Users\杨冬春\.gradle\caches\transforms-3\8f0c5f32c962b63d455e04ed8496204f\transformed\lifecycle-viewmodel-savedstate-2.7.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] C:\Users\杨冬春\.gradle\caches\transforms-3\2f60c763e0c22c0ceb4dd406c23cce26\transformed\lifecycle-viewmodel-ktx-2.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [io.coil-kt:coil:2.5.0] C:\Users\杨冬春\.gradle\caches\transforms-3\26a75e48d2a115a6560aa81024fb7d19\transformed\coil-2.5.0\AndroidManifest.xml:2:1-7:12
+MERGED from [io.coil-kt:coil-base:2.5.0] C:\Users\杨冬春\.gradle\caches\transforms-3\0b5b0799c57edcbc20138c017d387fec\transformed\coil-base-2.5.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] C:\Users\杨冬春\.gradle\caches\transforms-3\c9c5c4980b082d6d2dd323ddd1701769\transformed\lifecycle-runtime-2.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] C:\Users\杨冬春\.gradle\caches\transforms-3\099efc0ddbfac48f037781c2ca4851d5\transformed\lifecycle-viewmodel-2.7.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\杨冬春\.gradle\caches\transforms-3\e8bae376cc3fc418fd8db378d9812678\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\杨冬春\.gradle\caches\transforms-3\d506b9f0ee725530340e9458e10dae4b\transformed\savedstate-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] C:\Users\杨冬春\.gradle\caches\transforms-3\f9327e5447b38d13491180e8202e437f\transformed\lifecycle-runtime-ktx-2.7.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose:2.7.0] C:\Users\杨冬春\.gradle\caches\transforms-3\9bf8c96a0798fa9d64fc43deacfdebc4\transformed\lifecycle-viewmodel-compose-2.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.32.0] C:\Users\杨冬春\.gradle\caches\transforms-3\6373aba666a1dfaa596e8ebc5dbcbdcd\transformed\accompanist-drawablepainter-0.32.0\AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.compose.ui:ui-android:1.6.0] C:\Users\杨冬春\.gradle\caches\transforms-3\19ca3fef1be7e66320e1ddad01b986ba\transformed\ui-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\杨冬春\.gradle\caches\transforms-3\b24fabf3814e88c7715de07522768b77\transformed\autofill-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\杨冬春\.gradle\caches\transforms-3\82b31cb9f6aab621092c2b9d69fc8c15\transformed\appcompat-resources-1.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\杨冬春\.gradle\caches\transforms-3\8cc41fb51eaad97db6eafd93ec44c1e0\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\杨冬春\.gradle\caches\transforms-3\3faa838f61968b207718ebdff448e42e\transformed\vectordrawable-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.12.0] C:\Users\杨冬春\.gradle\caches\transforms-3\4dde0fce54f6341b6da19770f76a2130\transformed\core-1.12.0\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\杨冬春\.gradle\caches\transforms-3\58522d3f686609197c53f05f06d9104f\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.core:core-ktx:1.12.0] C:\Users\杨冬春\.gradle\caches\transforms-3\c7ef37dc5c33f97e330a7283d3c7cc4c\transformed\core-ktx-1.12.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.core:core-splashscreen:1.0.1] C:\Users\杨冬春\.gradle\caches\transforms-3\4218eef0b42a2f5f1da96eaf3a68cd74\transformed\core-splashscreen-1.0.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.6.0] C:\Users\杨冬春\.gradle\caches\transforms-3\c67b6e432bded0a847eb81ee9a619d76\transformed\runtime-saveable-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-android:1.6.0] C:\Users\杨冬春\.gradle\caches\transforms-3\54f6f8bfccab420e5eda251fa1357de0\transformed\runtime-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\杨冬春\.gradle\caches\transforms-3\8ef1b8ff2858effc16228738e0cf3094\transformed\annotation-experimental-1.3.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\杨冬春\.gradle\caches\transforms-3\096095fb3f46b0f49569eff3850aad1c\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\杨冬春\.gradle\caches\transforms-3\da2de8c6ac4d0cdf9dede0c7637f3f2f\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\杨冬春\.gradle\caches\transforms-3\cb64fc0a0422f37738c7cc6bed1d58f4\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\杨冬春\.gradle\caches\transforms-3\f46e4c7fe0d07f4beb7dccb050afcb8b\transformed\profileinstaller-1.3.1\AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\杨冬春\.gradle\caches\transforms-3\0d73aa4a5bd391df58036b5e74303c84\transformed\startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\杨冬春\.gradle\caches\transforms-3\0efabe82a1742624d9ae223f613eb851\transformed\tracing-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.exifinterface:exifinterface:1.3.6] C:\Users\杨冬春\.gradle\caches\transforms-3\c0080d546a3a59f6f620959026c16997\transformed\exifinterface-1.3.6\AndroidManifest.xml:17:1-24:12
+	package
+		INJECTED from C:\Users\杨冬春\.qclaw\workspace\WearGuba\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from C:\Users\杨冬春\.qclaw\workspace\WearGuba\app\src\main\AndroidManifest.xml
+	android:versionCode
+		INJECTED from C:\Users\杨冬春\.qclaw\workspace\WearGuba\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from C:\Users\杨冬春\.qclaw\workspace\WearGuba\app\src\main\AndroidManifest.xml:2:11-69
+uses-permission#android.permission.INTERNET
+ADDED from C:\Users\杨冬春\.qclaw\workspace\WearGuba\app\src\main\AndroidManifest.xml:4:5-67
+	android:name
+		ADDED from C:\Users\杨冬春\.qclaw\workspace\WearGuba\app\src\main\AndroidManifest.xml:4:22-64
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from C:\Users\杨冬春\.qclaw\workspace\WearGuba\app\src\main\AndroidManifest.xml:5:5-79
+	android:name
+		ADDED from C:\Users\杨冬春\.qclaw\workspace\WearGuba\app\src\main\AndroidManifest.xml:5:22-76
+uses-feature#android.hardware.type.watch
+ADDED from C:\Users\杨冬春\.qclaw\workspace\WearGuba\app\src\main\AndroidManifest.xml:6:5-64
+	android:name
+		ADDED from C:\Users\杨冬春\.qclaw\workspace\WearGuba\app\src\main\AndroidManifest.xml:6:19-61
+application
+ADDED from C:\Users\杨冬春\.qclaw\workspace\WearGuba\app\src\main\AndroidManifest.xml:8:5-27:19
+INJECTED from C:\Users\杨冬春\.qclaw\workspace\WearGuba\app\src\main\AndroidManifest.xml:8:5-27:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\杨冬春\.gradle\caches\transforms-3\6550c38e8c4d45945e6e4ea3d2f04f76\transformed\emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\杨冬春\.gradle\caches\transforms-3\6550c38e8c4d45945e6e4ea3d2f04f76\transformed\emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\杨冬春\.gradle\caches\transforms-3\f32f8a6bb35ea86a0bdc621e810ebd3e\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\杨冬春\.gradle\caches\transforms-3\f32f8a6bb35ea86a0bdc621e810ebd3e\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.12.0] C:\Users\杨冬春\.gradle\caches\transforms-3\4dde0fce54f6341b6da19770f76a2130\transformed\core-1.12.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.12.0] C:\Users\杨冬春\.gradle\caches\transforms-3\4dde0fce54f6341b6da19770f76a2130\transformed\core-1.12.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\杨冬春\.gradle\caches\transforms-3\096095fb3f46b0f49569eff3850aad1c\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\杨冬春\.gradle\caches\transforms-3\096095fb3f46b0f49569eff3850aad1c\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\杨冬春\.gradle\caches\transforms-3\f46e4c7fe0d07f4beb7dccb050afcb8b\transformed\profileinstaller-1.3.1\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\杨冬春\.gradle\caches\transforms-3\f46e4c7fe0d07f4beb7dccb050afcb8b\transformed\profileinstaller-1.3.1\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\杨冬春\.gradle\caches\transforms-3\0d73aa4a5bd391df58036b5e74303c84\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\杨冬春\.gradle\caches\transforms-3\0d73aa4a5bd391df58036b5e74303c84\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+	android:extractNativeLibs
+		INJECTED from C:\Users\杨冬春\.qclaw\workspace\WearGuba\app\src\main\AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.12.0] C:\Users\杨冬春\.gradle\caches\transforms-3\4dde0fce54f6341b6da19770f76a2130\transformed\core-1.12.0\AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from C:\Users\杨冬春\.qclaw\workspace\WearGuba\app\src\main\AndroidManifest.xml:13:9-35
+	android:label
+		ADDED from C:\Users\杨冬春\.qclaw\workspace\WearGuba\app\src\main\AndroidManifest.xml:12:9-29
+	android:roundIcon
+		ADDED from C:\Users\杨冬春\.qclaw\workspace\WearGuba\app\src\main\AndroidManifest.xml:11:9-48
+	android:icon
+		ADDED from C:\Users\杨冬春\.qclaw\workspace\WearGuba\app\src\main\AndroidManifest.xml:10:9-43
+	android:allowBackup
+		ADDED from C:\Users\杨冬春\.qclaw\workspace\WearGuba\app\src\main\AndroidManifest.xml:9:9-35
+	android:theme
+		ADDED from C:\Users\杨冬春\.qclaw\workspace\WearGuba\app\src\main\AndroidManifest.xml:14:9-46
+	android:usesCleartextTraffic
+		ADDED from C:\Users\杨冬春\.qclaw\workspace\WearGuba\app\src\main\AndroidManifest.xml:15:9-44
+activity#com.qqlkys.wearguba.MainActivity
+ADDED from C:\Users\杨冬春\.qclaw\workspace\WearGuba\app\src\main\AndroidManifest.xml:17:9-26:20
+	android:label
+		ADDED from C:\Users\杨冬春\.qclaw\workspace\WearGuba\app\src\main\AndroidManifest.xml:20:13-33
+	android:exported
+		ADDED from C:\Users\杨冬春\.qclaw\workspace\WearGuba\app\src\main\AndroidManifest.xml:19:13-36
+	android:name
+		ADDED from C:\Users\杨冬春\.qclaw\workspace\WearGuba\app\src\main\AndroidManifest.xml:18:13-60
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from C:\Users\杨冬春\.qclaw\workspace\WearGuba\app\src\main\AndroidManifest.xml:22:13-25:29
+action#android.intent.action.MAIN
+ADDED from C:\Users\杨冬春\.qclaw\workspace\WearGuba\app\src\main\AndroidManifest.xml:23:17-69
+	android:name
+		ADDED from C:\Users\杨冬春\.qclaw\workspace\WearGuba\app\src\main\AndroidManifest.xml:23:25-66
+category#android.intent.category.LAUNCHER
+ADDED from C:\Users\杨冬春\.qclaw\workspace\WearGuba\app\src\main\AndroidManifest.xml:24:17-77
+	android:name
+		ADDED from C:\Users\杨冬春\.qclaw\workspace\WearGuba\app\src\main\AndroidManifest.xml:24:27-74
+uses-sdk
+INJECTED from C:\Users\杨冬春\.qclaw\workspace\WearGuba\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from C:\Users\杨冬春\.qclaw\workspace\WearGuba\app\src\main\AndroidManifest.xml
+INJECTED from C:\Users\杨冬春\.qclaw\workspace\WearGuba\app\src\main\AndroidManifest.xml
+MERGED from [androidx.wear.compose:compose-material-core:1.3.1] C:\Users\杨冬春\.gradle\caches\transforms-3\f9768d96db4df1565ba221a697006adf\transformed\compose-material-core-1.3.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.wear.compose:compose-material-core:1.3.1] C:\Users\杨冬春\.gradle\caches\transforms-3\f9768d96db4df1565ba221a697006adf\transformed\compose-material-core-1.3.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.wear.compose:compose-navigation:1.3.1] C:\Users\杨冬春\.gradle\caches\transforms-3\fc5f5c4266cf1ce6535e7c21e0e40c99\transformed\compose-navigation-1.3.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.wear.compose:compose-navigation:1.3.1] C:\Users\杨冬春\.gradle\caches\transforms-3\fc5f5c4266cf1ce6535e7c21e0e40c99\transformed\compose-navigation-1.3.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.wear.compose:compose-foundation:1.3.1] C:\Users\杨冬春\.gradle\caches\transforms-3\a81d96c373653cf368d3dd5271b44788\transformed\compose-foundation-1.3.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.wear.compose:compose-foundation:1.3.1] C:\Users\杨冬春\.gradle\caches\transforms-3\a81d96c373653cf368d3dd5271b44788\transformed\compose-foundation-1.3.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.wear.compose:compose-material:1.3.1] C:\Users\杨冬春\.gradle\caches\transforms-3\4da7bc6e925f30ec3e74984519a86e1a\transformed\compose-material-1.3.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.wear.compose:compose-material:1.3.1] C:\Users\杨冬春\.gradle\caches\transforms-3\4da7bc6e925f30ec3e74984519a86e1a\transformed\compose-material-1.3.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.wear:wear-ongoing:1.0.0] C:\Users\杨冬春\.gradle\caches\transforms-3\a02b7eb9763243d10b6d2b7bc4ecbabc\transformed\wear-ongoing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.wear:wear-ongoing:1.0.0] C:\Users\杨冬春\.gradle\caches\transforms-3\a02b7eb9763243d10b6d2b7bc4ecbabc\transformed\wear-ongoing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.navigation:navigation-common-ktx:2.6.0] C:\Users\杨冬春\.gradle\caches\transforms-3\8087336133148b71f86143d98b15d751\transformed\navigation-common-ktx-2.6.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.6.0] C:\Users\杨冬春\.gradle\caches\transforms-3\8087336133148b71f86143d98b15d751\transformed\navigation-common-ktx-2.6.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.6.0] C:\Users\杨冬春\.gradle\caches\transforms-3\904dfafd619576df45ea6b6d982b5af3\transformed\navigation-runtime-ktx-2.6.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.6.0] C:\Users\杨冬春\.gradle\caches\transforms-3\904dfafd619576df45ea6b6d982b5af3\transformed\navigation-runtime-ktx-2.6.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-compose:2.6.0] C:\Users\杨冬春\.gradle\caches\transforms-3\ebeeeee9df0650d1954cf8155bf8e725\transformed\navigation-compose-2.6.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-compose:2.6.0] C:\Users\杨冬春\.gradle\caches\transforms-3\ebeeeee9df0650d1954cf8155bf8e725\transformed\navigation-compose-2.6.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common:2.6.0] C:\Users\杨冬春\.gradle\caches\transforms-3\a1048241c9d3cf5d3adbcb951d4014ca\transformed\navigation-common-2.6.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common:2.6.0] C:\Users\杨冬春\.gradle\caches\transforms-3\a1048241c9d3cf5d3adbcb951d4014ca\transformed\navigation-common-2.6.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.6.0] C:\Users\杨冬春\.gradle\caches\transforms-3\67832061d9117efde6c05d8d1678903c\transformed\navigation-runtime-2.6.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.6.0] C:\Users\杨冬春\.gradle\caches\transforms-3\67832061d9117efde6c05d8d1678903c\transformed\navigation-runtime-2.6.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.2] C:\Users\杨冬春\.gradle\caches\transforms-3\3f21e86174c8dfe41db2f3daf1fcccbd\transformed\activity-1.8.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.2] C:\Users\杨冬春\.gradle\caches\transforms-3\3f21e86174c8dfe41db2f3daf1fcccbd\transformed\activity-1.8.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-ktx:1.8.2] C:\Users\杨冬春\.gradle\caches\transforms-3\71bbd1b6415f13443627c33da558a598\transformed\activity-ktx-1.8.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.8.2] C:\Users\杨冬春\.gradle\caches\transforms-3\71bbd1b6415f13443627c33da558a598\transformed\activity-ktx-1.8.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.8.2] C:\Users\杨冬春\.gradle\caches\transforms-3\2374fa5a0c5a4929b8ad19568b6c89ff\transformed\activity-compose-1.8.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.8.2] C:\Users\杨冬春\.gradle\caches\transforms-3\2374fa5a0c5a4929b8ad19568b6c89ff\transformed\activity-compose-1.8.2\AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-compose:2.5.0] C:\Users\杨冬春\.gradle\caches\transforms-3\a18a828b5c25e8992b9456b7946f8fe9\transformed\coil-compose-2.5.0\AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-compose:2.5.0] C:\Users\杨冬春\.gradle\caches\transforms-3\a18a828b5c25e8992b9456b7946f8fe9\transformed\coil-compose-2.5.0\AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-compose-base:2.5.0] C:\Users\杨冬春\.gradle\caches\transforms-3\36959e7f3e16e653254dd2a54e6b2ad8\transformed\coil-compose-base-2.5.0\AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-compose-base:2.5.0] C:\Users\杨冬春\.gradle\caches\transforms-3\36959e7f3e16e653254dd2a54e6b2ad8\transformed\coil-compose-base-2.5.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.6.0] C:\Users\杨冬春\.gradle\caches\transforms-3\f6cff88b1ff6b24f28e957ccac0adac3\transformed\material-icons-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.6.0] C:\Users\杨冬春\.gradle\caches\transforms-3\f6cff88b1ff6b24f28e957ccac0adac3\transformed\material-icons-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.6.0] C:\Users\杨冬春\.gradle\caches\transforms-3\6f392be5b8740c926bbdc8806cb85ed4\transformed\material-ripple-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.6.0] C:\Users\杨冬春\.gradle\caches\transforms-3\6f392be5b8740c926bbdc8806cb85ed4\transformed\material-ripple-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.6.0] C:\Users\杨冬春\.gradle\caches\transforms-3\cd61d85ea5c2bc46f7d9bfcf1294d912\transformed\animation-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.6.0] C:\Users\杨冬春\.gradle\caches\transforms-3\cd61d85ea5c2bc46f7d9bfcf1294d912\transformed\animation-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.6.0] C:\Users\杨冬春\.gradle\caches\transforms-3\b8edbda07337e49a8b1c4a6f4a541d17\transformed\animation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.6.0] C:\Users\杨冬春\.gradle\caches\transforms-3\b8edbda07337e49a8b1c4a6f4a541d17\transformed\animation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.6.0] C:\Users\杨冬春\.gradle\caches\transforms-3\646e6d5f60820bacdef1968f90483c4c\transformed\foundation-layout-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.6.0] C:\Users\杨冬春\.gradle\caches\transforms-3\646e6d5f60820bacdef1968f90483c4c\transformed\foundation-layout-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.6.0] C:\Users\杨冬春\.gradle\caches\transforms-3\f0b6f5ce454d2564f30e14422f2226ea\transformed\foundation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.6.0] C:\Users\杨冬春\.gradle\caches\transforms-3\f0b6f5ce454d2564f30e14422f2226ea\transformed\foundation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.6.0] C:\Users\杨冬春\.gradle\caches\transforms-3\f0aac92019b701ef0310f338ce20b07b\transformed\ui-unit-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.6.0] C:\Users\杨冬春\.gradle\caches\transforms-3\f0aac92019b701ef0310f338ce20b07b\transformed\ui-unit-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.6.0] C:\Users\杨冬春\.gradle\caches\transforms-3\160f83fb26f00ab279244dd59a138cc9\transformed\ui-graphics-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.6.0] C:\Users\杨冬春\.gradle\caches\transforms-3\160f83fb26f00ab279244dd59a138cc9\transformed\ui-graphics-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.6.0] C:\Users\杨冬春\.gradle\caches\transforms-3\31ae56d8fee1554df4b99bafa9da6573\transformed\ui-geometry-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.6.0] C:\Users\杨冬春\.gradle\caches\transforms-3\31ae56d8fee1554df4b99bafa9da6573\transformed\ui-geometry-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.6.0] C:\Users\杨冬春\.gradle\caches\transforms-3\a9b8ff458c355262b3e2c6fa66bc4e4e\transformed\ui-util-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.6.0] C:\Users\杨冬春\.gradle\caches\transforms-3\a9b8ff458c355262b3e2c6fa66bc4e4e\transformed\ui-util-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.6.0] C:\Users\杨冬春\.gradle\caches\transforms-3\795c16e3d3230c93f65f729e18311f80\transformed\ui-text-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.6.0] C:\Users\杨冬春\.gradle\caches\transforms-3\795c16e3d3230c93f65f729e18311f80\transformed\ui-text-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\杨冬春\.gradle\caches\transforms-3\6550c38e8c4d45945e6e4ea3d2f04f76\transformed\emoji2-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\杨冬春\.gradle\caches\transforms-3\6550c38e8c4d45945e6e4ea3d2f04f76\transformed\emoji2-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\杨冬春\.gradle\caches\transforms-3\f32f8a6bb35ea86a0bdc621e810ebd3e\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\杨冬春\.gradle\caches\transforms-3\f32f8a6bb35ea86a0bdc621e810ebd3e\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] C:\Users\杨冬春\.gradle\caches\transforms-3\86f269d9a5d25d9db3a0c3844d69e947\transformed\lifecycle-livedata-core-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] C:\Users\杨冬春\.gradle\caches\transforms-3\86f269d9a5d25d9db3a0c3844d69e947\transformed\lifecycle-livedata-core-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] C:\Users\杨冬春\.gradle\caches\transforms-3\8f0c5f32c962b63d455e04ed8496204f\transformed\lifecycle-viewmodel-savedstate-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] C:\Users\杨冬春\.gradle\caches\transforms-3\8f0c5f32c962b63d455e04ed8496204f\transformed\lifecycle-viewmodel-savedstate-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] C:\Users\杨冬春\.gradle\caches\transforms-3\2f60c763e0c22c0ceb4dd406c23cce26\transformed\lifecycle-viewmodel-ktx-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] C:\Users\杨冬春\.gradle\caches\transforms-3\2f60c763e0c22c0ceb4dd406c23cce26\transformed\lifecycle-viewmodel-ktx-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil:2.5.0] C:\Users\杨冬春\.gradle\caches\transforms-3\26a75e48d2a115a6560aa81024fb7d19\transformed\coil-2.5.0\AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil:2.5.0] C:\Users\杨冬春\.gradle\caches\transforms-3\26a75e48d2a115a6560aa81024fb7d19\transformed\coil-2.5.0\AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-base:2.5.0] C:\Users\杨冬春\.gradle\caches\transforms-3\0b5b0799c57edcbc20138c017d387fec\transformed\coil-base-2.5.0\AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-base:2.5.0] C:\Users\杨冬春\.gradle\caches\transforms-3\0b5b0799c57edcbc20138c017d387fec\transformed\coil-base-2.5.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] C:\Users\杨冬春\.gradle\caches\transforms-3\c9c5c4980b082d6d2dd323ddd1701769\transformed\lifecycle-runtime-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] C:\Users\杨冬春\.gradle\caches\transforms-3\c9c5c4980b082d6d2dd323ddd1701769\transformed\lifecycle-runtime-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] C:\Users\杨冬春\.gradle\caches\transforms-3\099efc0ddbfac48f037781c2ca4851d5\transformed\lifecycle-viewmodel-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] C:\Users\杨冬春\.gradle\caches\transforms-3\099efc0ddbfac48f037781c2ca4851d5\transformed\lifecycle-viewmodel-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\杨冬春\.gradle\caches\transforms-3\e8bae376cc3fc418fd8db378d9812678\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\杨冬春\.gradle\caches\transforms-3\e8bae376cc3fc418fd8db378d9812678\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\杨冬春\.gradle\caches\transforms-3\d506b9f0ee725530340e9458e10dae4b\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\杨冬春\.gradle\caches\transforms-3\d506b9f0ee725530340e9458e10dae4b\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] C:\Users\杨冬春\.gradle\caches\transforms-3\f9327e5447b38d13491180e8202e437f\transformed\lifecycle-runtime-ktx-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] C:\Users\杨冬春\.gradle\caches\transforms-3\f9327e5447b38d13491180e8202e437f\transformed\lifecycle-runtime-ktx-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose:2.7.0] C:\Users\杨冬春\.gradle\caches\transforms-3\9bf8c96a0798fa9d64fc43deacfdebc4\transformed\lifecycle-viewmodel-compose-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose:2.7.0] C:\Users\杨冬春\.gradle\caches\transforms-3\9bf8c96a0798fa9d64fc43deacfdebc4\transformed\lifecycle-viewmodel-compose-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.32.0] C:\Users\杨冬春\.gradle\caches\transforms-3\6373aba666a1dfaa596e8ebc5dbcbdcd\transformed\accompanist-drawablepainter-0.32.0\AndroidManifest.xml:21:5-44
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.32.0] C:\Users\杨冬春\.gradle\caches\transforms-3\6373aba666a1dfaa596e8ebc5dbcbdcd\transformed\accompanist-drawablepainter-0.32.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.compose.ui:ui-android:1.6.0] C:\Users\杨冬春\.gradle\caches\transforms-3\19ca3fef1be7e66320e1ddad01b986ba\transformed\ui-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.6.0] C:\Users\杨冬春\.gradle\caches\transforms-3\19ca3fef1be7e66320e1ddad01b986ba\transformed\ui-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\杨冬春\.gradle\caches\transforms-3\b24fabf3814e88c7715de07522768b77\transformed\autofill-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\杨冬春\.gradle\caches\transforms-3\b24fabf3814e88c7715de07522768b77\transformed\autofill-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\杨冬春\.gradle\caches\transforms-3\82b31cb9f6aab621092c2b9d69fc8c15\transformed\appcompat-resources-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\杨冬春\.gradle\caches\transforms-3\82b31cb9f6aab621092c2b9d69fc8c15\transformed\appcompat-resources-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\杨冬春\.gradle\caches\transforms-3\8cc41fb51eaad97db6eafd93ec44c1e0\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\杨冬春\.gradle\caches\transforms-3\8cc41fb51eaad97db6eafd93ec44c1e0\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\杨冬春\.gradle\caches\transforms-3\3faa838f61968b207718ebdff448e42e\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\杨冬春\.gradle\caches\transforms-3\3faa838f61968b207718ebdff448e42e\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.12.0] C:\Users\杨冬春\.gradle\caches\transforms-3\4dde0fce54f6341b6da19770f76a2130\transformed\core-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.12.0] C:\Users\杨冬春\.gradle\caches\transforms-3\4dde0fce54f6341b6da19770f76a2130\transformed\core-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\杨冬春\.gradle\caches\transforms-3\58522d3f686609197c53f05f06d9104f\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\杨冬春\.gradle\caches\transforms-3\58522d3f686609197c53f05f06d9104f\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.core:core-ktx:1.12.0] C:\Users\杨冬春\.gradle\caches\transforms-3\c7ef37dc5c33f97e330a7283d3c7cc4c\transformed\core-ktx-1.12.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.12.0] C:\Users\杨冬春\.gradle\caches\transforms-3\c7ef37dc5c33f97e330a7283d3c7cc4c\transformed\core-ktx-1.12.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-splashscreen:1.0.1] C:\Users\杨冬春\.gradle\caches\transforms-3\4218eef0b42a2f5f1da96eaf3a68cd74\transformed\core-splashscreen-1.0.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core-splashscreen:1.0.1] C:\Users\杨冬春\.gradle\caches\transforms-3\4218eef0b42a2f5f1da96eaf3a68cd74\transformed\core-splashscreen-1.0.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.6.0] C:\Users\杨冬春\.gradle\caches\transforms-3\c67b6e432bded0a847eb81ee9a619d76\transformed\runtime-saveable-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.6.0] C:\Users\杨冬春\.gradle\caches\transforms-3\c67b6e432bded0a847eb81ee9a619d76\transformed\runtime-saveable-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.6.0] C:\Users\杨冬春\.gradle\caches\transforms-3\54f6f8bfccab420e5eda251fa1357de0\transformed\runtime-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.6.0] C:\Users\杨冬春\.gradle\caches\transforms-3\54f6f8bfccab420e5eda251fa1357de0\transformed\runtime-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\杨冬春\.gradle\caches\transforms-3\8ef1b8ff2858effc16228738e0cf3094\transformed\annotation-experimental-1.3.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\杨冬春\.gradle\caches\transforms-3\8ef1b8ff2858effc16228738e0cf3094\transformed\annotation-experimental-1.3.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\杨冬春\.gradle\caches\transforms-3\096095fb3f46b0f49569eff3850aad1c\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\杨冬春\.gradle\caches\transforms-3\096095fb3f46b0f49569eff3850aad1c\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\杨冬春\.gradle\caches\transforms-3\da2de8c6ac4d0cdf9dede0c7637f3f2f\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\杨冬春\.gradle\caches\transforms-3\da2de8c6ac4d0cdf9dede0c7637f3f2f\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\杨冬春\.gradle\caches\transforms-3\cb64fc0a0422f37738c7cc6bed1d58f4\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\杨冬春\.gradle\caches\transforms-3\cb64fc0a0422f37738c7cc6bed1d58f4\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\杨冬春\.gradle\caches\transforms-3\f46e4c7fe0d07f4beb7dccb050afcb8b\transformed\profileinstaller-1.3.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\杨冬春\.gradle\caches\transforms-3\f46e4c7fe0d07f4beb7dccb050afcb8b\transformed\profileinstaller-1.3.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\杨冬春\.gradle\caches\transforms-3\0d73aa4a5bd391df58036b5e74303c84\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\杨冬春\.gradle\caches\transforms-3\0d73aa4a5bd391df58036b5e74303c84\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\杨冬春\.gradle\caches\transforms-3\0efabe82a1742624d9ae223f613eb851\transformed\tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\杨冬春\.gradle\caches\transforms-3\0efabe82a1742624d9ae223f613eb851\transformed\tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.6] C:\Users\杨冬春\.gradle\caches\transforms-3\c0080d546a3a59f6f620959026c16997\transformed\exifinterface-1.3.6\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.6] C:\Users\杨冬春\.gradle\caches\transforms-3\c0080d546a3a59f6f620959026c16997\transformed\exifinterface-1.3.6\AndroidManifest.xml:20:5-22:41
+	android:targetSdkVersion
+		INJECTED from C:\Users\杨冬春\.qclaw\workspace\WearGuba\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from C:\Users\杨冬春\.qclaw\workspace\WearGuba\app\src\main\AndroidManifest.xml
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\杨冬春\.gradle\caches\transforms-3\6550c38e8c4d45945e6e4ea3d2f04f76\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\杨冬春\.gradle\caches\transforms-3\f32f8a6bb35ea86a0bdc621e810ebd3e\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\杨冬春\.gradle\caches\transforms-3\f32f8a6bb35ea86a0bdc621e810ebd3e\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\杨冬春\.gradle\caches\transforms-3\f46e4c7fe0d07f4beb7dccb050afcb8b\transformed\profileinstaller-1.3.1\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\杨冬春\.gradle\caches\transforms-3\f46e4c7fe0d07f4beb7dccb050afcb8b\transformed\profileinstaller-1.3.1\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\杨冬春\.gradle\caches\transforms-3\0d73aa4a5bd391df58036b5e74303c84\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\杨冬春\.gradle\caches\transforms-3\0d73aa4a5bd391df58036b5e74303c84\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\杨冬春\.gradle\caches\transforms-3\6550c38e8c4d45945e6e4ea3d2f04f76\transformed\emoji2-1.3.0\AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\杨冬春\.gradle\caches\transforms-3\6550c38e8c4d45945e6e4ea3d2f04f76\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\杨冬春\.gradle\caches\transforms-3\6550c38e8c4d45945e6e4ea3d2f04f76\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\杨冬春\.gradle\caches\transforms-3\6550c38e8c4d45945e6e4ea3d2f04f76\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\杨冬春\.gradle\caches\transforms-3\6550c38e8c4d45945e6e4ea3d2f04f76\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\杨冬春\.gradle\caches\transforms-3\6550c38e8c4d45945e6e4ea3d2f04f76\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\杨冬春\.gradle\caches\transforms-3\6550c38e8c4d45945e6e4ea3d2f04f76\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\杨冬春\.gradle\caches\transforms-3\f32f8a6bb35ea86a0bdc621e810ebd3e\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\杨冬春\.gradle\caches\transforms-3\f32f8a6bb35ea86a0bdc621e810ebd3e\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\杨冬春\.gradle\caches\transforms-3\f32f8a6bb35ea86a0bdc621e810ebd3e\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:30:17-78
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] C:\Users\杨冬春\.gradle\caches\transforms-3\4dde0fce54f6341b6da19770f76a2130\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.12.0] C:\Users\杨冬春\.gradle\caches\transforms-3\4dde0fce54f6341b6da19770f76a2130\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.12.0] C:\Users\杨冬春\.gradle\caches\transforms-3\4dde0fce54f6341b6da19770f76a2130\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+permission#com.qqlkys.wearguba.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] C:\Users\杨冬春\.gradle\caches\transforms-3\4dde0fce54f6341b6da19770f76a2130\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.12.0] C:\Users\杨冬春\.gradle\caches\transforms-3\4dde0fce54f6341b6da19770f76a2130\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.12.0] C:\Users\杨冬春\.gradle\caches\transforms-3\4dde0fce54f6341b6da19770f76a2130\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] C:\Users\杨冬春\.gradle\caches\transforms-3\4dde0fce54f6341b6da19770f76a2130\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.12.0] C:\Users\杨冬春\.gradle\caches\transforms-3\4dde0fce54f6341b6da19770f76a2130\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+uses-permission#com.qqlkys.wearguba.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] C:\Users\杨冬春\.gradle\caches\transforms-3\4dde0fce54f6341b6da19770f76a2130\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.12.0] C:\Users\杨冬春\.gradle\caches\transforms-3\4dde0fce54f6341b6da19770f76a2130\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\杨冬春\.gradle\caches\transforms-3\f46e4c7fe0d07f4beb7dccb050afcb8b\transformed\profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\杨冬春\.gradle\caches\transforms-3\f46e4c7fe0d07f4beb7dccb050afcb8b\transformed\profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\杨冬春\.gradle\caches\transforms-3\f46e4c7fe0d07f4beb7dccb050afcb8b\transformed\profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\杨冬春\.gradle\caches\transforms-3\f46e4c7fe0d07f4beb7dccb050afcb8b\transformed\profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\杨冬春\.gradle\caches\transforms-3\f46e4c7fe0d07f4beb7dccb050afcb8b\transformed\profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\杨冬春\.gradle\caches\transforms-3\f46e4c7fe0d07f4beb7dccb050afcb8b\transformed\profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\杨冬春\.gradle\caches\transforms-3\f46e4c7fe0d07f4beb7dccb050afcb8b\transformed\profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\杨冬春\.gradle\caches\transforms-3\f46e4c7fe0d07f4beb7dccb050afcb8b\transformed\profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\杨冬春\.gradle\caches\transforms-3\f46e4c7fe0d07f4beb7dccb050afcb8b\transformed\profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\杨冬春\.gradle\caches\transforms-3\f46e4c7fe0d07f4beb7dccb050afcb8b\transformed\profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\杨冬春\.gradle\caches\transforms-3\f46e4c7fe0d07f4beb7dccb050afcb8b\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\杨冬春\.gradle\caches\transforms-3\f46e4c7fe0d07f4beb7dccb050afcb8b\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\杨冬春\.gradle\caches\transforms-3\f46e4c7fe0d07f4beb7dccb050afcb8b\transformed\profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\杨冬春\.gradle\caches\transforms-3\f46e4c7fe0d07f4beb7dccb050afcb8b\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\杨冬春\.gradle\caches\transforms-3\f46e4c7fe0d07f4beb7dccb050afcb8b\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\杨冬春\.gradle\caches\transforms-3\f46e4c7fe0d07f4beb7dccb050afcb8b\transformed\profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\杨冬春\.gradle\caches\transforms-3\f46e4c7fe0d07f4beb7dccb050afcb8b\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\杨冬春\.gradle\caches\transforms-3\f46e4c7fe0d07f4beb7dccb050afcb8b\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\杨冬春\.gradle\caches\transforms-3\f46e4c7fe0d07f4beb7dccb050afcb8b\transformed\profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\杨冬春\.gradle\caches\transforms-3\f46e4c7fe0d07f4beb7dccb050afcb8b\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\杨冬春\.gradle\caches\transforms-3\f46e4c7fe0d07f4beb7dccb050afcb8b\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
